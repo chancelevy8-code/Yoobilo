@@ -1,0 +1,85 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  /* Marges gauche et droite identiques : le contenu fait 876px max, centré */
+  padding: 12px max(24px, calc((100% - 876px) / 2));
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #ffffff;
+  width: 100%;
+  box-sizing: border-box;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* --- Logo --- */
+.logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.logo-icon {
+  height: 20px;      /* on fixe seulement la hauteur */
+  width: auto;       /* la largeur suit les proportions du logo */
+  display: block;
+  object-fit: contain;
+}
+
+/* --- Menu centré --- */
+.nav {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 35px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #1f2937;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+
+.nav-link:hover {
+  color: #15803d;
+}
+
+/* --- Bouton --- */
+.btn-download {
+  flex-shrink: 0;
+  background-color: #0e8a3b;
+  color: #ffffff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-download:hover {
+  background-color: #166534;
+}
+
+/* --- Mobile --- */
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+  }
+}

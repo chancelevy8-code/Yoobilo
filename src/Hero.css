@@ -1,0 +1,144 @@
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 8% 95px; /* Plus d'espace en bas pour laisser respirer les téléphones au-dessus de la ligne */
+  background-color: #FCF7EE;
+  gap: 40px;
+}
+
+
+.hero-left {
+  flex: 1;
+  max-width: 520px; /* Force le titre sur 3 lignes exactement comme l'image */
+}
+
+.hero-left h1 {
+  font-size: 46px;
+  font-weight: 700;
+  color:#0f4623;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin-bottom: 20px;
+}
+
+
+.hero-left p {
+  font-size: 17px;
+  color: #4b5563;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+/* --- Les deux boutons --- */
+.hero-buttons {
+  /* 2. Alignez les deux boutons côte à côte avec un espace de 16px */
+  display: flex;
+  gap: 16px;
+  
+  margin-bottom: 40px;
+}
+
+.btn-primary {
+  background-color: #0e8a3b;
+  color: #ffffff;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 9999px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: #111827;
+  border: 1px solid #d1d5db;
+  padding: 14px 28px;
+  border-radius: 9999px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* --- Les 3 avantages en bas --- */
+.hero-features {
+  display: flex;
+  flex-wrap: wrap; /* Autorise le 3ème élément à descendre automatiquement à la ligne */
+  gap: 16px 32px;  /* 16px d'espace vertical entre les 2 lignes, 32px d'espace horizontal */
+  max-width: 520px; /* Force le passage à la ligne juste après les 2 premiers éléments */
+}
+
+.hero-feature {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-feature-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hero-feature-text {
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+  margin: 0;
+  line-height: 1;
+  white-space: nowrap; /* Garde chaque phrase bien droite sur une seule ligne */
+}
+
+
+/* --- Colonne de droite : Les 3 téléphones style maquette --- */
+.hero-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.phones-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px; /* On gère l'espace entre les téléphones avec les marges négatives */
+}
+
+/* Style commun : bordure blanche épaisse et ombre douce */
+.phone-img {
+  width: 175px;
+  max-width: 175px;
+  height: auto;
+  flex-shrink: 0;
+  border: 6px solid #ffffff;
+  outline: 1px solid #e5e7eb;
+  border-radius: 26px;
+  background-color: #ffffff;
+  box-shadow: 0 20px 30px -10px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease;
+}
+
+/* Téléphone central : légèrement remonté par rapport aux deux autres */
+.phone-center {
+  width: 205px;
+  max-width: 205px;
+  transform: translateY(-14px);
+  z-index: 2;
+  margin: 0;
+}
+
+/* Téléphone de gauche : descendu et incliné */
+.phone-left {
+  transform: translateY(24px) translateX(-4px) rotate(-6deg);
+  z-index: 1;
+}
+
+/* Téléphone de droite : descendu et incliné */
+.phone-right {
+  transform: translateY(24px) translateX(4px) rotate(6deg);
+  z-index: 1;
+}
+

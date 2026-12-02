@@ -1,0 +1,49 @@
+.partners-section {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #FCF7EE;
+  padding: 28px 0 36px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.partners-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #102c1a;
+  margin: 0 0 24px;
+}
+
+.partners-slider-wrapper {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+.partners-track {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+  width: max-content;
+  animation: scrollPartners 22s linear infinite;
+}
+
+.partners-track:hover {
+  animation-play-state: paused;
+}
+
+.partner-logo-item img {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+}
+
+@keyframes scrollPartners {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
