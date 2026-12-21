@@ -60,7 +60,7 @@ const Footer = () => (
       </div>
 
       {/* Colonnes de liens */}
-      <div className="flex gap-x-10">
+      <div className="grid grid-cols-2 sm:flex gap-x-10 gap-y-8">
         {COLUMNS.map((col) => (
           <nav key={col.title} aria-label={col.title}>
             <h3 className="text-[11px] font-bold uppercase mb-4">{col.title}</h3>

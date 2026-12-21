@@ -12,7 +12,7 @@ const PARTNERS = [
 const Partners = () => {
   return (
     <section id="enseignes" className="bg-[#FFF8EE] text-[#102c1a]">
-      <div className="max-w-[1140px] mx-auto py-20 px-6">
+      <div className="max-w-[1140px] mx-auto py-12 md:py-20 px-6">
         <div className="w-full max-w-[760px]">
           <h2 className="text-[26px] font-bold text-[#0f4623] tracking-tight mb-2">
             Les enseignes que vous aimez
@@ -21,7 +21,7 @@ const Partners = () => {
             Nous travaillons avec des supermarchés reconnus pour des prix fiables et des reçus clairs.
           </p>
 
-          <ul className="flex flex-nowrap items-center justify-between gap-x-6 pt-6 overflow-x-auto">
+          <ul className="grid grid-cols-2 gap-x-6 gap-y-4 pt-6 md:flex md:flex-nowrap md:items-center md:justify-between">
             {PARTNERS.map((name) => (
               <li key={name} className="flex items-center gap-2.5 shrink-0">
                 <Store

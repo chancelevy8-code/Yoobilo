@@ -45,10 +45,10 @@ const Features = () => {
       {/* Courbe de transition avec la section précédente (à retirer si elle est déjà gérée ailleurs) */}
       <div className="h-14 bg-[#FCF7EE] rounded-b-[50%]" aria-hidden="true" />
 
-      <div className="max-w-[1140px] mx-auto py-20 px-6">
+      <div className="max-w-[1140px] mx-auto py-12 md:py-20 px-6">
         {/* En-tête */}
-        <div className="text-center mb-16">
-          <h2 className="text-[38px] font-bold text-[#0f4623] tracking-tight mb-2">
+        <div className="text-center mb-10 md:mb-16">
+  <h2 className="text-[28px] md:text-[38px] font-bold text-[#0f4623] tracking-tight mb-2">
             Pensé pour vous simplifier la vie
           </h2>
           <p className="text-[15px] text-gray-500">
@@ -69,7 +69,7 @@ const Features = () => {
 
           {/* Colonne gauche */}
           <div className="flex flex-col gap-9 lg:col-start-1 lg:row-start-1 lg:items-end">
-            <div className="flex flex-col gap-9 max-w-[250px] w-full">
+            <div className="flex flex-col gap-9 max-w-[320px] lg:max-w-[250px] w-full mx-auto lg:mx-0">
               {LEFT_FEATURES.map((feature) => (
                 <FeatureItem key={feature.title} {...feature} />
               ))}
@@ -78,7 +78,7 @@ const Features = () => {
 
           {/* Colonne droite */}
           <div className="flex flex-col gap-9 lg:col-start-3 lg:row-start-1">
-            <div className="flex flex-col gap-9 max-w-[250px] w-full">
+            <div className="flex flex-col gap-9 max-w-[320px] lg:max-w-[250px] w-full mx-auto lg:mx-0">
               {RIGHT_FEATURES.map((feature) => (
                 <FeatureItem key={feature.title} {...feature} />
               ))}

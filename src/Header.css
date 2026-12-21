@@ -77,9 +77,47 @@
   background-color: #166534;
 }
 
-/* --- Mobile --- */
+.burger {
+  display: none;
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  color: #102c1a;
+}
+
 @media (max-width: 768px) {
+  .btn-download {
+    display: none;
+  }
+
+  .burger {
+    display: block;
+  }
+
   .nav {
     display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 16px 24px;
+  }
+
+  .nav.nav-open {
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .nav-link {
+    font-size: 14px;
   }
 }

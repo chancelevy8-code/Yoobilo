@@ -17,8 +17,8 @@ const BecomeYoober = () => (
     />
 
     {/* Filigrane "Yoobilo" incliné, coupé à gauche et à droite */}
-    <span
-      className="absolute -left-16 top-[36%] -translate-y-1/2 -rotate-[10deg] text-[340px] font-extrabold leading-none whitespace-nowrap select-none pointer-events-none text-transparent opacity-20"
+    <span text-[180px] md:text-[340px]
+      className="absolute -left-10 md:-left-16 top-[36%] -translate-y-1/2 -rotate-[10deg]  font-extrabold leading-none whitespace-nowrap select-none pointer-events-none text-transparent opacity-20"
       style={{ WebkitTextStroke: '3px #ffffff' }}
       aria-hidden="true"
     >
@@ -26,9 +26,9 @@ const BecomeYoober = () => (
     </span>
 
     {/* Contenu centré : texte + scooter */}
-    <div className="relative max-w-[900px] mx-auto px-6 pt-32 pb-36 flex flex-col md:flex-row items-center justify-center gap-10 md:gap-16">
+    <div className="relative max-w-[900px] mx-auto px-6 pt-20 pb-28 md:pt-32 md:pb-36 flex flex-col md:flex-row items-center justify-center gap-8 md:gap-16">
       <div>
-        <h2 className="text-[24px] font-bold tracking-tight mb-5">Devenez Yoober</h2>
+        <h2 className="text-[22px] md:text-[24px] font-bold tracking-tight mb-5">Devenez Yoober</h2>
 
         <ul className="flex flex-col gap-4 mb-8">
           {BENEFITS.map((text) => (
@@ -50,7 +50,7 @@ const BecomeYoober = () => (
       <img
         src={scooter}
         alt="Scooter de livraison Yoobilo"
-        className="block w-[360px] max-w-full h-auto shrink-0 -scale-x-100"
+        className="block w-[260px] md:w-[360px] max-w-full h-auto shrink-0 -scale-x-100"
       />
     </div>
 

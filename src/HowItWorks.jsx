@@ -70,10 +70,10 @@ const HowItWorks = () => {
 
   return (
     <section id="comment-ca-marche" className="bg-[#FCF7EE] text-[#102c1a]">
-      <div className="max-w-[1140px] mx-auto py-20 px-6 flex flex-col lg:flex-row items-end justify-between gap-16">
+     <div className="max-w-[1140px] mx-auto py-12 md:py-20 px-6 flex flex-col lg:flex-row items-center lg:items-end justify-between gap-12 lg:gap-16">
         {/* Colonne gauche */}
         <div className="flex-1 max-w-[540px] w-full">
-          <h2 className="text-[38px] font-bold text-[#0f4623] tracking-tight mb-2">
+         <h2 className="text-[30px] md:text-[38px] font-bold text-[#0f4623] tracking-tight mb-2">
             Comment ça marche ?
           </h2>
           <p className="text-[15px] text-gray-500 mb-8">
@@ -83,7 +83,7 @@ const HowItWorks = () => {
           <div
             role="tablist"
             aria-label="Choisir le parcours"
-            className="flex gap-8 border-b border-[#E5DFD3] mb-9"
+           className="flex gap-5 md:gap-8 border-b border-[#E5DFD3] mb-9"
           >
             {TABS.map((tab) => {
               const isActive = activeTab === tab.id;
@@ -134,7 +134,7 @@ const HowItWorks = () => {
 
         {/* Colonne droite : arche fixe + image calée en bas */}
         <div className="flex-1 flex justify-center lg:justify-end w-full">
-          <div className="w-[380px] max-w-full h-[490px] bg-[#F4BA86] rounded-t-full rounded-b-2xl overflow-hidden flex items-end justify-center">
+          <div className="w-[320px] md:w-[380px] max-w-full h-[420px] md:h-[490px] bg-[#F4BA86] ...">
             <img
               src={currentData.image}
               alt={currentData.alt}

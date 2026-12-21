@@ -32,8 +32,8 @@ const FAQ = () => {
 
   return (
     <section id="faq" className="bg-white text-[#102c1a]">
-      <div className="max-w-[480px] mx-auto pt-24 pb-24 px-6">
-        <h2 className="text-[38px] font-bold text-[#0f4623] tracking-tight text-center mb-8">
+      <div className="max-w-[480px] mx-auto pt-14 pb-14 md:pt-24 md:pb-24 px-6">
+       <h2 className="text-[24px] md:text-[28px] font-bold text-[#0f4623] tracking-tight text-center mb-8">
           Questions fréquentes
         </h2>
 
