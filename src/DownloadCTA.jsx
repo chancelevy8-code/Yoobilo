@@ -1,11 +1,10 @@
-import React from 'react';
 import StoreButtons from './StoreButtons';
-import qrCode from './assets/qrcode.webp';       // ← ton QR code
-import appScreen from './assets/app-code.webp'; // ← capture « code de remise »
+import qrCode from './assets/qrcode.webp';
+import appScreen from './assets/app-code.webp';
 
 const DownloadCTA = () => (
   <section id="telecharger" className="bg-white px-6 py-16">
-    <div className="max-w-[805px] mx-auto bg-[#FF9548] rounded-[32px] px-10 py-10 flex flex-col md:flex-row items-center justify-between gap-8">
+    <div className="max-w-[805px] mx-auto bg-[#FF9548] rounded-[32px] px-10 py-10 flex flex-col md:flex-row-reverse items-center justify-between gap-8">
       <div className="max-w-[420px]">
         <h2 className="text-[26px] font-extrabold leading-tight tracking-tight text-white mb-6">
           Téléchargez Yoobilo et recevez vos courses sans bouger de chez vous.

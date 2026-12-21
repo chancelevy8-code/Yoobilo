@@ -41,7 +41,7 @@ const FeatureItem = ({ title, description }) => (
 
 const Features = () => {
   return (
-    <section id="avantages" className="bg-white text-[#102c1a]">
+    <section id="fonctionnalites" className="bg-white text-[#102c1a]">
       {/* Courbe de transition avec la section précédente (à retirer si elle est déjà gérée ailleurs) */}
       <div className="h-14 bg-[#FCF7EE] rounded-b-[50%]" aria-hidden="true" />
 

@@ -8,4 +8,11 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  server: {
+    allowedHosts: [
+      'dating-twine-unmapped.ngrok-free.dev' ,
+      '.ngork-free.dev',
+      '.ngrok-free.app'
+    ]
+  }
 })

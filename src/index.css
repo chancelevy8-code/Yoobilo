@@ -10,6 +10,14 @@
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  section[id] {
+    scroll-margin-top: 70px; /* hauteur du header collant */
+  }
+
   body {
     margin: 0;
     font-family: 'Plus Jakarta Sans', sans-serif;

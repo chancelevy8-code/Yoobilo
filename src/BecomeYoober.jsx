@@ -1,5 +1,5 @@
 import { Check } from 'lucide-react';
-import scooter from './assets/scooter.webp'; 
+import scooter from './assets/scooter.webp';
 
 const BENEFITS = [
   'Revenus flexibles, payés sur votre wallet',
@@ -16,9 +16,9 @@ const BecomeYoober = () => (
       aria-hidden="true"
     />
 
-    {/* Filigrane "Yoobilo" incliné */}
+    {/* Filigrane "Yoobilo" incliné, coupé à gauche et à droite */}
     <span
-      className="absolute -left-24 top-1/2 -translate-y-1/2 -rotate-[8deg] text-[380px] font-bold leading-none whitespace-nowrap select-none pointer-events-none text-transparent opacity-20"
+      className="absolute -left-16 top-[36%] -translate-y-1/2 -rotate-[10deg] text-[340px] font-extrabold leading-none whitespace-nowrap select-none pointer-events-none text-transparent opacity-20"
       style={{ WebkitTextStroke: '3px #ffffff' }}
       aria-hidden="true"
     >
@@ -26,14 +26,14 @@ const BecomeYoober = () => (
     </span>
 
     {/* Contenu centré : texte + scooter */}
-    <div className="relative max-w-[820px] mx-auto px-6 pt-28 pb-36 flex flex-col md:flex-row items-center justify-center gap-10 md:gap-16">
-      <div className="max-w-[400px]">
-        <h2 className="text-[22px] font-bold tracking-tight mb-5">Devenez Yoober</h2>
+    <div className="relative max-w-[900px] mx-auto px-6 pt-32 pb-36 flex flex-col md:flex-row items-center justify-center gap-10 md:gap-16">
+      <div>
+        <h2 className="text-[24px] font-bold tracking-tight mb-5">Devenez Yoober</h2>
 
-        <ul className="flex flex-col gap-3.5 mb-7">
+        <ul className="flex flex-col gap-4 mb-8">
           {BENEFITS.map((text) => (
-            <li key={text} className="flex items-center gap-3 text-[12px] font-medium">
-              <Check size={16} className="text-white/60 shrink-0" aria-hidden="true" />
+            <li key={text} className="flex items-center gap-3 text-[12.5px] font-medium">
+              <Check size={18} className="text-white/70 shrink-0" aria-hidden="true" />
               {text}
             </li>
           ))}
@@ -50,12 +50,19 @@ const BecomeYoober = () => (
       <img
         src={scooter}
         alt="Scooter de livraison Yoobilo"
-        className="block w-[290px] max-w-full h-auto shrink-0 -scale-x-100"
+        className="block w-[360px] max-w-full h-auto shrink-0 -scale-x-100"
       />
     </div>
 
     {/* Courbe blanche en bas */}
-    <div className="absolute bottom-0 left-0 w-full h-16 bg-white rounded-t-[50%]" aria-hidden="true" />
+    <svg
+      className="absolute bottom-0 left-0 w-full h-[50px] block"
+      viewBox="0 0 100 10"
+      preserveAspectRatio="none"
+      aria-hidden="true"
+    >
+      <path d="M0 10 Q50 -10 100 10 Z" fill="#ffffff" />
+    </svg>
   </section>
 );
 

@@ -64,9 +64,9 @@
 /* --- Les 3 avantages en bas --- */
 .hero-features {
   display: flex;
-  flex-wrap: wrap; /* Autorise le 3ème élément à descendre automatiquement à la ligne */
-  gap: 16px 32px;  /* 16px d'espace vertical entre les 2 lignes, 32px d'espace horizontal */
-  max-width: 520px; /* Force le passage à la ligne juste après les 2 premiers éléments */
+  flex-direction: column; /* un avantage par ligne */
+  align-items: flex-start;
+  gap: 14px;              /* espace vertical entre les avantages */
 }
 
 .hero-feature {
